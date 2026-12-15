@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="20" fill="#e0e7ff"/>
+  <circle cx="120" cy="96" r="52" fill="#ffffff" opacity="0.85"/>
+  <text x="120" y="114" font-size="54" text-anchor="middle">🍪</text>
+  <rect x="24" y="164" width="192" height="52" rx="12" fill="#ffffff" opacity="0.92"/>
+  <text x="120" y="188" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#1e3a8a" text-anchor="middle">Bánh Oreo</text>
+  <text x="120" y="207" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#4b5563" text-anchor="middle">120g</text>
+</svg>
